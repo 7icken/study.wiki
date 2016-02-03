@@ -2,7 +2,7 @@
 커스텀 사이드바는 사이드바 하단에 나타나는 필드입니다.
 
 - [[home]]
-- [[wiki]]
+- [[hyperlink]]
 - [[project]]
    - [[milestone]]
    - [[meeting]]
